@@ -49,5 +49,5 @@ License
 This project is licensed under the MIT License. See the LICENSE file for more details.
 
 Contact
-
+common
 For questions or support, please contact the development team at support@studentpracticesystem.com.
